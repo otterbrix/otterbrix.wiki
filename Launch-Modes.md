@@ -1,11 +1,11 @@
-### script execution mode Default
-```
+### Script execution mode Default
+```Bash
 rocketjoed run.py
 ```
 
-### script execution mode  and ipyparrlel
+### Script execution mode  and ipyparrlel
 
-```
-ipcontroller --debug 
+```Bash
+ipcontroller 
 rocketjoed run.py --jupyter_engine --worker_number 2 --jupyter_connection $HOME/.ipython/profile_default/security/ipcontroller-engine.json
 ```
