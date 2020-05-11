@@ -5,5 +5,6 @@ rocketjoed run.py
 
 ### script execution mode  and ipyparrlel
 ```
-rocketjoed run.py --jupyter_mode
+ipcontroller --debug 
+rocketjoed run.py --jupyter_engine --worker_mode 2 --jupyter_connection /root/.ipython/profile_default/security/ipcontroller-engine.json
 ```
