@@ -3,7 +3,7 @@
 rocketjoed run.py
 ```
 
-### script execution mode  andd ipyparrlel
+### script execution mode  and ipyparrlel
 ```
 rocketjoed run.py --jupyter_mode
 ```
