@@ -1,1 +1,0 @@
-![](https://github.com/cyberduckninja/docs/blob/master/images/jupyter_notebook.jpg)
