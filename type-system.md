@@ -1,4 +1,4 @@
-| PostgreSQL         | C++                                    | Apache Arrow (DataFrame) | Description |
+| SQL         | C++                                    | DataFrame | Description |
 |--------------------|----------------------------------------|--------------------------|-------------|
 | SMALLINT           | short (signed/unsigned)                | Int16                    | Small integer |
 | INTEGER            | int                                    | Int32                    | Integer |
