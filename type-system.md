@@ -6,7 +6,7 @@
 | DECIMAL, NUMERIC   | no direct equivalent                   | Decimal                  | Decimal number |
 | REAL               | float                                  | Float                    | Floating point number |
 | DOUBLE PRECISION   | double                                 | Double                   | Double precision floating point number |
-| CHAR(N), CHARACTER(N) | char, char[N]                          | String, LargeString      | Character or string |
+| CHAR(N), CHARACTER(N) | std::string                          | String, LargeString      | Character or string |
 | VARCHAR(N), CHARACTER VARYING(N) | std::string                | String, LargeString      | Variable length string |
 | TEXT               | std::string                            | String, LargeString      | Large text |
 | BOOLEAN            | bool                                   | Boolean                  | Boolean value |
