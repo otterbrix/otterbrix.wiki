@@ -3,7 +3,7 @@
 | SMALLINT           | short (signed/unsigned)                | Int16                    | Small integer |
 | INTEGER            | int                                    | Int32                    | Integer |
 | BIGINT             | long long                              | Int64                    | Big integer |
-| DECIMAL, NUMERIC   | no direct equivalent                   | Decimal                  | Decimal number |
+| DECIMAL, NUMERIC   | decimal                  | Decimal                  | Decimal number |
 | REAL               | float                                  | Float                    | Floating point number |
 | DOUBLE PRECISION   | double                                 | Double                   | Double precision floating point number |
 | CHAR(N), CHARACTER(N) | std::string                          | String, LargeString      | Character or string |
