@@ -10,9 +10,9 @@
 | VARCHAR(N), CHARACTER VARYING(N) | std::string                | String, LargeString      | Variable length string |
 | TEXT               | std::string                            | String, LargeString      | Large text |
 | BOOLEAN            | bool                                   | Boolean                  | Boolean value |
-| DATE               | no direct equivalent                   | Date32, Date64           | Date |
-| TIME               | no direct equivalent                   | Time32, Time64           | Time |
-| TIMESTAMP          | no direct equivalent                   | Timestamp                | Date and time |
+| DATE               | chrono(uint64_t)                   | Date32, Date64           | Date |
+| TIME               | chrono(uint64_t)                   | Time32, Time64           | Time |
+| TIMESTAMP          | chrono(uint64_t)                   | Timestamp                | Date and time |
 | ARRAY              | std::array, std::vector                | List, LargeList          | Arrays |
 | JSON, JSONB        | no direct equivalent                   | no direct equivalent     | JSON data structures |
 | UUID               | no direct equivalent                   | no direct equivalent     | Universal Unique Identifier |
