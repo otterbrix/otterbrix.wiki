@@ -1,8 +1,8 @@
 | SQL         | Ottergon                                    | DataFrame | Description |
 |--------------------|----------------------------------------|--------------------------|-------------|
-| SMALLINT           | short (signed/unsigned)                | Int16                    | Small integer |
-| INTEGER            | int                                    | Int32                    | Integer |
-| BIGINT             | long long                              | Int64                    | Big integer |
+| SMALLINT           | short (signed/unsigned)  int16_t               | Int16                    | Small integer |
+| INTEGER            | int32_t                                    | Int32                    | Integer |
+| BIGINT             | int64_t                              | Int64                    | Big integer |
 | DECIMAL, NUMERIC   | decimal                  | Decimal                  | Decimal number |
 | REAL               | float                                  | Float                    | Floating point number |
 | DOUBLE PRECISION   | double                                 | Double                   | Double precision floating point number |
