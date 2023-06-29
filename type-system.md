@@ -14,7 +14,7 @@
 | TIME               | chrono(uint64_t)                   | Time32, Time64           | Time |
 | TIMESTAMP          | chrono(uint64_t)                   | Timestamp                | Date and time |
 | ARRAY              | std::array, std::vector                | List, LargeList          | Arrays |
-| JSON, JSONB        | no direct equivalent                   | no direct equivalent     | JSON data structures |
+| JSON, JSONB        | document                   | no direct equivalent     | JSON data structures |
 | UUID               | no direct equivalent                   | no direct equivalent     | Universal Unique Identifier |
 | BIT(N)             | std::bitset<N>                         | no direct equivalent     | Bit string |
 | BYTEA              | std::vector<unsigned char>             | Binary, LargeBinary      | Binary data |
