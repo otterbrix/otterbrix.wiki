@@ -1,4 +1,4 @@
-| SQL         | C++                                    | DataFrame | Description |
+| SQL         | Ottergon                                    | DataFrame | Description |
 |--------------------|----------------------------------------|--------------------------|-------------|
 | SMALLINT           | short (signed/unsigned)                | Int16                    | Small integer |
 | INTEGER            | int                                    | Int32                    | Integer |
