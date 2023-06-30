@@ -1,4 +1,4 @@
-|                                   | SQL         | Ottoergon                                    | DataFrame |
+|                                   | SQL         | Ottergon                                    | DataFrame |
 |-----------------------------------|--------------------|----------------------------------------|--------------------------|
 | Small integer                     | SMALLINT           | short (signed/unsigned)                | Int16                    |
 | Tiny integer                      | -                  | short (signed/unsigned)                | Int8                     |
