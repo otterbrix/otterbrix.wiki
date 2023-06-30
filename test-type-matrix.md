@@ -9,7 +9,6 @@
 | Autoincrement big integer         | BIGSERIAL          | -                                      | -                        |
 | Decimal number                    | DECIMAL, NUMERIC   | no direct equivalent                   | Decimal                  |
 | Real number                       | REAL               | float                                  | Float                    |
-| Money                             | MONEY              | no direct equivalent                   | no direct equivalent     |
 | Double precision floating point   | DOUBLE PRECISION   | double                                 | Double                   |
 | Character or string               | CHAR(N), CHARACTER(N) | char, char[N]                          | String, LargeString      |
 | Variable length string            | VARCHAR(N), CHARACTER VARYING(N) | std::string                | String, LargeString      |
