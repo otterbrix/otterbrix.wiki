@@ -1,1 +1,1 @@
-Welcome to the RocketJoe wiki!
+Welcome to the Ottergon wiki!
