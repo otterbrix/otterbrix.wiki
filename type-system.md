@@ -30,3 +30,6 @@ Ottergon: Columnar storage (Datafraem)  is entirely based on Arrow data types an
 | -                  | -                                      | Union                    | Data type that can hold values of different types |
 | -                  | -                                      | Dictionary               | Dictionary for efficient encoding of repeating values |
 | -                  | -                                      | Null                     | Special data type for representing NULL values |
+
+
+To learn more about the internal representation of these data types, check the [Arrow columnar format](https://arrow.apache.org/docs/format/Columnar.html).
