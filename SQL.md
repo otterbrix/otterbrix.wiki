@@ -1,6 +1,6 @@
 **Otterbrix**: Columnar storage (Datafraem)  is entirely based on Arrow data types and backed by Arrow memory arrays. This makes data processing cache-efficient and well-supported for Inter Process Communication. Most data types follow the exact implementation from Arrow, with exception of Utf8 (this is actually LargeUtf8), Categorical, and Object (support is limited). The data types are:
 
-|                                   | PostgreSQL         | C++                                    | Apache Arrow (DataFrame) |
+|                                   | SQL         | C++                                    | DataFrame |
 |-----------------------------------|--------------------|----------------------------------------|--------------------------|
 | Small integer                     | SMALLINT           | short (signed/unsigned)                | Int16                    |
 | Tiny integer                      | -                  | short (signed/unsigned)                | Int8                     |
